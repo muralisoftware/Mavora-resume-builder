@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mavora-resume-builder.vercel.app/sitemap.xml
