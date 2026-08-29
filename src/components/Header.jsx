@@ -34,6 +34,14 @@ export default function Header({ view, setView, onPrint, score }) {
             <Edit3 size={14} className="sm:hidden" />
             <span>Builder</span>
           </button>
+          <button
+            onClick={() => setView("about")}
+            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md font-medium transition-colors ${
+              view === "about" ? "text-neutral-900 bg-neutral-100" : "text-neutral-500 hover:text-neutral-900"
+            }`}
+          >
+            <span>About</span>
+          </button>
         </nav>
 
         <div className="flex items-center gap-2 sm:gap-3">

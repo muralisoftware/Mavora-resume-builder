@@ -3,6 +3,7 @@ import Header from "./components/Header.jsx";
 import Footer from "./components/Footer.jsx";
 import HomePage from "./components/HomePage.jsx";
 import BuilderPage from "./components/BuilderPage.jsx";
+import AboutPage from "./components/AboutPage.jsx";
 import Preview from "./components/previews/Preview.jsx";
 import { THEMES } from "./data/themes.js";
 import { DEFAULT_DATA, nextId } from "./data/defaultData.js";
@@ -58,9 +59,9 @@ export default function App() {
       <Header view={view} setView={setView} onPrint={handlePrint} score={score} />
 
       <div className="flex-1 no-print">
-        {view === "home" ? (
-          <HomePage setView={setView} setThemeId={setThemeId} />
-        ) : (
+        {view === "home" && <HomePage setView={setView} setThemeId={setThemeId} />}
+        {view === "about" && <AboutPage setView={setView} />}
+        {view === "builder" && (
           <BuilderPage
             themeId={themeId}
             setThemeId={setThemeId}
